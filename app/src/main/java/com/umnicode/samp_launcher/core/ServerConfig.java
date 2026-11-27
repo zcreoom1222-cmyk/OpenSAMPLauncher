@@ -24,10 +24,10 @@ import java.net.UnknownHostException;
 import java.util.Locale;
 
 public class ServerConfig {
-    public String IP = "";
-    public int Port = 0;
+    public String IP = "157.254.192.30";
+    public int Port = 7777;
 
-    public String Name = "";
+    public String Name = "KOPZING";
     public String Password = "";
 
     public String Version = "";
